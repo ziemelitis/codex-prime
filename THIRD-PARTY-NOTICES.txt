@@ -1,0 +1,23 @@
+CODEX PRIME — Inventaire des ressources tierces
+Dernière mise à jour : 30 novembre 2026
+
+Aucune dépendance npm ni bibliothèque externe intégrée n'a été identifiée
+dans les sources de la branche main examinée le 30 novembre 2026.
+HTML, CSS et JavaScript natifs ; polices système du navigateur.
+Aucun fichier Lucide Icons ni Google Fonts identifié.
+
+Source documentaire : Awesome Vibe Coding
+https://github.com/Scap-Mehdi/awesome-vibecoding
+Licence déclarée par le projet : CC0-1.0.
+https://github.com/Scap-Mehdi/awesome-vibecoding/blob/main/LICENSE.md
+https://creativecommons.org/publicdomain/zero/1.0/
+La sélection et les descriptions du catalogue sont adaptées en français.
+Les droits des tiers, notamment les marques, ne sont pas couverts
+automatiquement par cette licence.
+
+Cloudflare Pages : service d'hébergement, non une bibliothèque embarquée.
+Conditions : https://www.cloudflare.com/terms/
+Claude et ChatGPT : assistance à la conception et au développement,
+soumise aux conditions des fournisseurs et aux droits des tiers.
+
+Actualiser cet inventaire avant toute intégration de nouvelles ressources.
