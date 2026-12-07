@@ -6,12 +6,13 @@
   "vars": {
     "ACCESS_TEAM_DOMAIN": "",
     "ACCESS_AUD": ""
-  }
-  // Après création de la base D1, ajouter ici d1_databases :
-  // , "d1_databases": [{
-  //   "binding": "DB",
-  //   "database_name": "codex-prime-edition",
-  //   "database_id": "ID_REEL_DE_LA_BASE",
-  //   "migrations_dir": "worker/migrations"
-  // }]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "codex-prime-edition",
+      "database_id": "3bab9743-1e58-48e5-86f4-67905a5833d2",
+      "migrations_dir": "worker/migrations"
+    }
+  ]
 }
