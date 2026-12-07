@@ -1,0 +1,17 @@
+{
+  "name": "codex-prime-edition",
+  "main": "worker/worker.mjs",
+  "compatibility_date": "2026-12-07",
+  "workers_dev": true,
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": ""
+  }
+  // Après création de la base D1, ajouter ici d1_databases :
+  // , "d1_databases": [{
+  //   "binding": "DB",
+  //   "database_name": "codex-prime-edition",
+  //   "database_id": "ID_REEL_DE_LA_BASE",
+  //   "migrations_dir": "worker/migrations"
+  // }]
+}
