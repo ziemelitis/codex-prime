@@ -1,0 +1,65 @@
+.consentement {
+  color-scheme: light;
+  color: #18202a;
+  background: #fff;
+  border: 2px solid #344054;
+  border-radius: 1rem;
+  width: min(38rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  box-sizing: border-box;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+.consentement::backdrop { background: rgb(10 20 30 / 65%); }
+.consentement [hidden] { display: none !important; }
+.consentement h2 { margin: 0 0 1rem; font-size: 1.5rem; }
+.consentement p { font-size: 1rem; }
+.consentement a { color: #005394; text-decoration: underline; }
+.consentement-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .65rem; }
+.consentement button {
+  font: inherit;
+  font-weight: 600;
+  color: #18202a;
+  background: #eef1f5;
+  border: 2px solid #475467;
+  border-radius: .5rem;
+  padding: .75rem .5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.consentement button:hover { background: #dce4ec; }
+.consentement :focus-visible { outline: 3px solid #005394; outline-offset: 3px; }
+.consentement fieldset { border: 1px solid #475467; border-radius: .5rem; padding: .75rem; margin: 0 0 1rem; }
+.consentement-usage { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 52px; margin: 0; font: inherit; cursor: pointer; }
+.consentement-switch { display: flex; align-items: center; gap: .5rem; }
+.consentement-switch input {
+  appearance: none;
+  width: 2.9rem;
+  height: 1.6rem;
+  border: 2px solid #475467;
+  background: #64748b;
+  border-radius: 1rem;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.consentement-switch input::before {
+  content: '';
+  display: block;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: .1rem;
+  border-radius: 50%;
+  background: #fff;
+}
+.consentement-switch input:checked { background: #166534; }
+.consentement-switch input:checked::before { margin-left: 1.35rem; }
+.consentement-switch span { min-width: 2rem; }
+@media (max-width: 480px) {
+  .consentement-actions { grid-auto-flow: row; grid-auto-rows: 1fr; }
+}
+@media (forced-colors: active) {
+  .consentement-switch input { appearance: auto; }
+  .consentement-switch input::before { display: none; }
+}
