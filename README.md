@@ -36,3 +36,10 @@ Aucun traceur facultatif, script distant, police distante ou cookie de suivi n�
 ## Développement
 
 Ouvrir `index.html` localement dans un navigateur. Aucun processus de compilation ni installation de dépendances n’est nécessaire.
+
+## Propriété intellectuelle
+
+- `credits.html` : crédits et droits de propriété intellectuelle.
+- `LICENSE` : réserve de droits sur les contributions originales, hors ressources tierces.
+- `THIRD-PARTY-NOTICES.txt` : inventaire des ressources tierces.
+- `robots.txt` : opposition à la collecte pour l'entraînement IA, sans bloquer le référencement classique. Vérifier le fichier servi après déploiement ; les directives ne sont pas une protection technique.

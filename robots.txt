@@ -1,0 +1,18 @@
+# Reservation of rights: text and data mining / AI training.
+# French Intellectual Property Code, Article L.122-5-3 III.
+# Applies to content for which the publisher holds the relevant rights.
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-train=no
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
